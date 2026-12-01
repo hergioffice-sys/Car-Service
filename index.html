@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Service</title>
+
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>CAR SERVICE</h1>
+        <p>Rezervo takimin tënd në servis!</p>
+
+        <form id="servisForm">
+
+            <label>Emri dhe Mbiemri</label>
+            <input type="text" id="emri" placeholder="Shkruaj emrin">
+
+            <label>Tipi i makinës</label>
+            <select id="makina">
+                <option value="">Zgjidh makinën</option>
+                <option>Volkswagen</option>
+                <option>Mercedes-Benz</option>
+                <option>BMW</option>
+                <option>Audi</option>
+                <option>Volvo</option>
+                <option>Toyota</option>
+                <option>Tjetër</option>
+            </select>
+
+            <label>Data e takimit</label>
+            <input type="date" id="data">
+
+            <label>Ora e takimit</label>
+            <input type="time" id="ora">
+
+            <label>Problemi i makinës</label>
+            <textarea id="problemi" placeholder="Përshkruaj problemin..."></textarea>
+
+            <button type="submit">Rezervo Takimin</button>
+
+        </form>
+
+    </div>
+
+    <script src="script/script.js"></script>
+
+</body>
+</html>
